@@ -1,7 +1,6 @@
 # Data Analyst Portfolio
 
-Hi! I'm an aspiring data analyst based in Anapa, Russia, open to remote roles worldwide.
-This repository contains practice projects in SQL, statistics and data visualization.
+my analyst portfolio.
 
 ## Projects
 | Project | What it covers | Stack |
@@ -15,6 +14,6 @@ This repository contains practice projects in SQL, statistics and data visualiza
 SQL · Python (pandas, numpy, scipy, matplotlib) · Tableau / Power BI / Looker Studio · Excel · A/B testing · statistics
 
 ## Contact
-[LinkedIn] · [email] · [Telegram]
+nerovroma3@gmail.com  Tg - Gifts_Worlds
 
 > Data in these projects is synthetic or for practice; this is stated in each project's README.
